@@ -1,0 +1,12 @@
+web hosting using ubuntu/Linux:
+
+Ngnix/Apache HTTPD  
+cp 
+mv
+config
+putty
+WinSCP(SSH)
+SSL
+
+web hosting using windows:
+
